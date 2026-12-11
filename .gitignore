@@ -1,0 +1,7 @@
+# 站点运行时与敏感文件，永不入库
+wp-config.php
+*.tar.gz
+*.sql
+*.db
+uploads/
+*.log
