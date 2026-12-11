@@ -27,23 +27,28 @@
 
 ## 仓库未收录的部分
 
-服务器 `wp-content` 下另有 13 个主题和 2 个插件（均为官方或第三方原版，未修改）：
+服务器 `wp-content` 下另有 13 个主题和 2 个插件，均为官方或第三方原版、未修改，故不入库：
 
-| 主题 | 版本 | 体积 | | 插件 | 版本 | 体积 |
-| --- | --- | --- | --- | --- | --- | --- |
-| astra | 4.9.0 | 24 MB | | woocommerce | 9.7.1 | 56 MB |
-| zakra | 4.1.4 | 16 MB | | akismet | 5.3.6 | 464 KB |
-| kadence | 1.2.18 | 12 MB | | | | |
-| neve | 4.0.1 | 12 MB | | | | |
-| twentytwentyfive | 1.0 | 8.6 MB | | | | |
-| go | — | 4.7 MB | | | | |
-| woostify | 2.3.9 | 4.4 MB | | | | |
-| ipsum | 1.0 | 3.7 MB | | | | |
-| context-blog | 1.1.8 | 3.6 MB | | | | |
-| twentytwentyfour | 1.3 | 3.3 MB | | | | |
-| twentytwentythree | 1.6 | 2.8 MB | | | | |
-| popularfx | 1.2.6 | 1.2 MB | | | | |
-| ink-context-blog | 1.0.5 | 896 KB | | | | |
+| 主题 | 版本 | 体积 |
+| --- | --- | --- |
+| astra | 4.9.0 | 24 MB |
+| zakra | 4.1.4 | 16 MB |
+| kadence | 1.2.18 | 12 MB |
+| neve | 4.0.1 | 12 MB |
+| twentytwentyfive | 1.0 | 8.6 MB |
+| go | — | 4.7 MB |
+| woostify | 2.3.9 | 4.4 MB |
+| ipsum | 1.0 | 3.7 MB |
+| context-blog | 1.1.8 | 3.6 MB |
+| twentytwentyfour | 1.3 | 3.3 MB |
+| twentytwentythree | 1.6 | 2.8 MB |
+| popularfx | 1.2.6 | 1.2 MB |
+| ink-context-blog | 1.0.5 | 896 KB |
+
+| 插件 | 版本 | 体积 |
+| --- | --- | --- |
+| woocommerce | 9.7.1 | 56 MB |
+| akismet | 5.3.6 | 464 KB |
 
 需要全量镜像时按下面的命令抽取即可。
 
